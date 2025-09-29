@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análise Estratégica - KDABOA</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="antialiased">
+
+    <header class="bg-white/80 backdrop-blur-lg sticky top-0 z-50 shadow-sm">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-extrabold text-gray-800">
+                Análise Estratégica <span class="text-[#6f42c1]">KDABOA</span>
+            </h1>
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#overview" class="nav-link text-gray-600 font-medium pb-1">Visão Geral</a>
+                <a href="#audience" class="nav-link text-gray-600 font-medium pb-1">Público-Alvo</a>
+                <a href="#competitors" class="nav-link text-gray-600 font-medium pb-1">Concorrência</a>
+                <a href="#swot" class="nav-link text-gray-600 font-medium pb-1">Análise SWOT</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container mx-auto px-6 py-12">
+
+        <section id="overview" class="mb-20 pt-16 -mt-16">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-extrabold text-gray-900 mb-4">Visão Geral do Produto</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                    O KDABOA nasceu para resolver uma dificuldade comum entre os jovens: a falta de informações acessíveis sobre eventos locais. A plataforma dá voz ativa à juventude, permitindo que compartilhem problemas e sugestões, transformando ideias em soluções tecnológicas que conectam pessoas, ideias e inovação.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200">
+                    <h3 class="text-2xl font-bold text-[#6f42c1] mb-4">🎯 Missão</h3>
+                    <p class="text-gray-700">Dar voz à juventude, transformando suas ideias e necessidades em soluções tecnológicas inovadoras que gerem impacto real na comunidade.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200">
+                    <h3 class="text-2xl font-bold text-[#6f42c1] mb-4">🔭 Visão</h3>
+                    <p class="text-gray-700">Ser referência como plataforma que, a partir da escuta ativa do público jovem, cria, conecta e inova, transformando tecnologia em mudança social positiva.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200">
+                    <h3 class="text-2xl font-bold text-[#6f42c1] mb-4">💖 Valores</h3>
+                    <p class="text-gray-700">Escuta ativa, inovação guiada pela comunidade, colaboração, inclusão, diversidade e impacto social como pilares centrais.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="audience" class="mb-20 pt-16 -mt-16">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-extrabold text-gray-900 mb-4">Público-Alvo Conectado</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                    O ecossistema do KDABOA une dois grupos principais: a juventude que busca experiências e os empreendedores que as promovem, criando um ciclo de valor mútuo.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">🕺 Jovens Usuários (16-30 anos)</h3>
+                    <ul class="space-y-3 text-gray-700">
+                        <li><span class="text-[#6f42c1] font-bold mr-2">✔</span> Urbanos, conectados e socialmente engajados.</li>
+                        <li><span class="text-[#6f42c1] font-bold mr-2">✔</span> Buscam informações confiáveis sobre a vida cultural da cidade.</li>
+                        <li><span class="text-[#6f42c1] font-bold mr-2">✔</span> Valorizam experiências digitais intuitivas e avaliações de outros usuários.</li>
+                        <li><span class="text-[#6f42c1] font-bold mr-2">✔</span> Desejam participar, sugerir e cocriar soluções para sua realidade.</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">🏪 Donos de Estabelecimentos</h3>
+                    <ul class="space-y-3 text-gray-700">
+                        <li><span class="text-[#6f42c1] font-bold mr-2">✔</span> Bares, restaurantes, casas de show e espaços culturais.</li>
+                        <li><span class="text-[#6f42c1] font-bold mr-2">✔</span> Enfrentam dificuldades para divulgar seus eventos e alcançar novos públicos.</li>
+                        <li><span class="text-[#6f42c1] font-bold mr-2">✔</span> Buscam ferramentas acessíveis e eficazes para promover suas atividades.</li>
+                        <li><span class="text-[#6f42c1] font-bold mr-2">✔</span> Querem se conectar diretamente com o público jovem consumidor de cultura.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="competitors" class="mb-20 pt-16 -mt-16">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-extrabold text-gray-900 mb-4">Cenário Competitivo</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                    O KDABOA se posiciona de forma única em um mercado com players consolidados. O gráfico abaixo ilustra o cenário, destacando o foco e o modelo de negócio de cada plataforma. <strong class="text-[#6f42c1]">Clique nos pontos para ver detalhes</strong>.
+                </p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200">
+                <div class="grid lg:grid-cols-3 gap-8">
+                    <div class="lg:col-span-2">
+                        <div class="chart-container">
+                            <canvas id="competitorsChart"></canvas>
+                        </div>
+                    </div>
+                    <div id="competitor-info" class="flex flex-col justify-center bg-gray-50 p-6 rounded-lg">
+                        <h3 id="competitor-name" class="text-2xl font-bold text-gray-800 mb-2">Selecione um concorrente</h3>
+                        <p id="competitor-desc" class="text-gray-600 mb-4">Clique em um ponto no gráfico para ver a descrição e o diferencial competitivo do KDABOA.</p>
+                        <div id="competitor-diff-container" class="hidden">
+                            <h4 class="font-bold text-[#6f42c1] mb-2">Diferencial KDABOA:</h4>
+                            <p id="competitor-diff" class="text-gray-600"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="swot" class="pt-16 -mt-16">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-extrabold text-gray-900 mb-4">Análise SWOT Estratégica</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                    Uma análise completa dos fatores internos (Forças e Fraquezas) e externos (Oportunidades e Ameaças) que definem o posicionamento estratégico do KDABOA.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="swot-card bg-green-50 p-8 rounded-2xl border-2 border-green-200">
+                    <h3 class="text-3xl font-bold text-green-800 mb-4">👍 Forças</h3>
+                    <ul class="space-y-3 text-green-900">
+                        <li><strong>Nicho bem definido:</strong> Foco em jovens e eventos locais, gratuitos ou de baixo custo.</li>
+                        <li><strong>Comunidade engajada:</strong> Plataforma colaborativa onde a própria comunidade alimenta o conteúdo.</li>
+                        <li><strong>Foco Hiperlocal:</strong> Atende a uma demanda de cidades fora dos grandes centros urbanos.</li>
+                        <li><strong>Acessibilidade:</strong> Barreira de entrada zero para pequenos produtores culturais e estabelecimentos.</li>
+                    </ul>
+                </div>
+                <div class="swot-card bg-red-50 p-8 rounded-2xl border-2 border-red-200">
+                    <h3 class="text-3xl font-bold text-red-800 mb-4">👎 Fraquezas</h3>
+                    <ul class="space-y-3 text-red-900">
+                        <li><strong>Modelo de monetização:</strong> Ausência de um plano claro para a sustentabilidade financeira do negócio.</li>
+                        <li><strong>Dependência de massa crítica:</strong> Necessita de um alto volume de usuários e eventos para gerar valor.</li>
+                        <li><strong>Desafio de escalabilidade:</strong> O modelo hiperlocal pode ser complexo e custoso para replicar em novas cidades.</li>
+                        <li><strong>Reconhecimento de marca:</strong> Concorrência com players de grande porte e marca já consolidada.</li>
+                    </ul>
+                </div>
+                <div class="swot-card bg-blue-50 p-8 rounded-2xl border-2 border-blue-200">
+                    <h3 class="text-3xl font-bold text-blue-800 mb-4">🚀 Oportunidades</h3>
+                    <ul class="space-y-3 text-blue-900">
+                        <li><strong>Parcerias estratégicas:</strong> Colaborações com prefeituras, secretarias de cultura e coletivos locais.</li>
+                        <li><strong>Expansão geográfica:</strong> Replicar o modelo em outras cidades de médio porte com cena cultural ativa.</li>
+                        <li><strong>Funcionalidades Premium:</strong> Oferecer serviços pagos para estabelecimentos (destaques, analytics, etc.).</li>
+                        <li><strong>Fortalecimento da cultura local:</strong> Tornar-se a principal plataforma para a cena cultural independente e comunitária.</li>
+                    </ul>
+                </div>
+                <div class="swot-card bg-yellow-50 p-8 rounded-2xl border-2 border-yellow-200">
+                    <h3 class="text-3xl font-bold text-yellow-800 mb-4">⚡ Ameaças</h3>
+                    <ul class="space-y-3 text-yellow-900">
+                        <li><strong>Movimento dos grandes players:</strong> Plataformas como Instagram ou Sympla podem lançar features similares.</li>
+                        <li><strong>Mudança de comportamento:</strong> Novas redes sociais ou formas de interação podem diminuir o engajamento.</li>
+                        <li><strong>Qualidade do conteúdo:</strong> Risco de informações desatualizadas ou falsas em um modelo gerado por usuários.</li>
+                        <li><strong>Surgimento de novos concorrentes:</strong> Novas startups podem surgir com um modelo de negócio similar e mais capital.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-white mt-20">
+        <div class="container mx-auto px-6 py-8 text-center text-gray-500">
+            <p>&copy; 2025 Análise Estratégica KDABOA. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+
+</body>
+</html>
